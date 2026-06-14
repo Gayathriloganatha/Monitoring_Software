@@ -15,12 +15,32 @@ public class loginlocators {
         PageFactory.initElements(driver, this);
     }
 
-    @FindBy(xpath = "//input[@id='email']")
-    public WebElement email;
+    @FindBy(xpath = "//a[@id='customer_register_link']")
+    public WebElement signIn;
 
-    @FindBy(xpath = "//input[@id='password']")
-    public WebElement pass;
+    @FindBy(xpath = "//input[@name='customer[first_name]']")
+    public WebElement firstName;
 
-    @FindBy(xpath = "//button[@id='loginBtn']")
-    public WebElement signinbtn;
+    @FindBy(xpath = "//input[@name='customer[last_name]']")
+    public WebElement lastName;
+
+    @FindBy(xpath = "//input[@name='customer[email]']")
+    public WebElement emailAddress;
+
+    @FindBy(xpath = "//input[@name='customer[password]']")
+    public WebElement passWord;
+
+    @FindBy(xpath = "//input[@value='Create']")
+    public WebElement createBtn;
+
+    @FindBy(xpath = "//input[@id='search-field']")
+    public WebElement searchBtn;
+
+
+
+
+
+
+
+
 }
